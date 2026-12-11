@@ -1,0 +1,19 @@
+composer.lock
+  s_e527ee9abe3bbd::t_5e87ef19a60d2a 7,310,314,318-319,356,364-365,369,372-373,429-430,434,438,442-443,448,479,481-482,486,490,494-495,501,507,538,540-541,545,549,553-554,591,593-594
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6a441c96efe01b0e1527a2770cd14f9c77a7ec8c",
+  "prompts": {},
+  "sessions": {
+    "s_e527ee9abe3bbd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "37a45c12-2eb1-4ff7-bfe5-06b8fd04cb63",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marcin Michalski <marcin.michalski@lendable.co.uk>"
+    }
+  }
+}
