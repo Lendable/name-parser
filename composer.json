@@ -16,7 +16,7 @@
         "phpunit/phpunit": "^13.5.1",
         "rector/rector": "^2.9.4",
         "php-cs-fixer/shim": "^3.95.33",
-        "lendable/composer-license-checker": "^1.4.1",
+        "lendable/composer-license-checker": "^1.4.2",
         "phpstan/phpstan": "^2.4.0",
         "phpstan/phpstan-phpunit": "^2.1.11",
         "phpstan/phpstan-deprecation-rules": "^2.0.7",
